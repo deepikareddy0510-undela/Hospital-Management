@@ -1,0 +1,5 @@
+1	madhu	19	Fever	0
+4	Preethi	22	Headache	1
+3	Keerthi	21	cough	2
+1	Deepika	19	fever	4
+1	Deepika	19	Fever	4

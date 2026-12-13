@@ -1,0 +1,2 @@
+10	madhu	19	cold	0
+50	Yuktha	30	fever	0
